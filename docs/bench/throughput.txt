@@ -1,0 +1,13 @@
+512x7 ctx512 tok4096 compile=False: {"params": 30.2, "B": 8, "tok_s": [73248, 73299, 73501], "peak": 1.95, "reserved": 2.18, "smi": "2205 MHz, 79.29 W, 62.75"}
+512x7 ctx512 tok4096 compile=True: {"params": 30.2, "B": 8, "tok_s": [103207, 104616, 103967], "peak": 1.16, "reserved": 1.19, "smi": "2160 MHz, 79.58 W, 69.09"}
+512x7 ctx512 tok32768 compile=True: {"params": 30.2, "B": 64, "tok_s": [102937, 102783, 102765], "peak": 6.08, "reserved": 6.89, "smi": "2010 MHz, 79.69 W, 71.47"}
+512x7 ctx1024 tok8192 compile=True: {"params": 30.2, "B": 8, "tok_s": [98305, 100005, 99484], "peak": 1.86, "reserved": 1.96, "smi": "2122 MHz, 79.64 W, 75.38"}
+512x7 ctx1024 tok16384 compile=True: {"params": 30.2, "B": 16, "tok_s": [99079, 98553, 98813], "peak": 3.27, "reserved": 3.58, "smi": "2062 MHz, 79.43 W, 77.00"}
+512x7 ctx1024 tok32768 compile=True: {"params": 30.2, "B": 32, "tok_s": [97151, 97298, 96991], "peak": 6.08, "reserved": 6.89, "smi": "2002 MHz, 79.69 W, 80.09"}
+512x17 ctx1024 tok8192 compile=True: {"params": 61.3, "B": 8, "tok_s": [46294, 47106, 46939], "peak": 3.91, "reserved": 4.03, "smi": "2100 MHz, 79.56 W, 81.66"}
+512x17 ctx1024 tok16384 compile=True: {"params": 61.3, "B": 16, "tok_s": [46512, 46319, 46456], "peak": 6.96, "reserved": 7.05, "smi": "2017 MHz, 79.55 W, 82.38"}
+512x17 ctx1024 tok32768 compile=True: OOM
+768x12 ctx1024 tok8192 compile=True: {"params": 97.5, "B": 8, "tok_s": [32577, 32896, 32776], "peak": 4.57, "reserved": 4.95, "smi": "2040 MHz, 79.75 W, 83.31"}
+768x12 ctx1024 tok16384 compile=True: OOM
+576x29 ctx1024 tok8192 compile=True: OOM
+total s 292
