@@ -1,0 +1,27 @@
+data = "data/cache/fineweb_edu"
+seed = 0
+compile = true
+
+train_tokens = 300_000_000
+batch_size = 32
+micro_batch = 16
+
+lr = 2e-3
+min_lr_ratio = 0.01
+warmup_steps = 300
+weight_decay = 0.1
+grad_clip = 1.0
+
+log_every = 20
+eval_every = 1000
+eval_batches = 32
+final_eval_batches = 192
+checkpoint_every = 1000
+
+[model]
+vocab_size = 16384
+context = 1024
+dim = 512
+layers = 7
+heads = 8
+ffn_dim = 1344
