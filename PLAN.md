@@ -28,7 +28,7 @@ The evidence behind this plan is in `docs/research.md`.
 - [x] Checkpoint and resume that matches an uninterrupted run
 - [x] Near-duplicate check between held-out and training text
 - [x] Learning rate sweep for the 30M baseline: 2e-3 (see docs/experiments.md)
-- [ ] Baseline on 5 seeds, to measure the noise
+- [x] Baseline on 5 seeds, to measure the noise: 1.1756 ± 0.0025 (see docs/experiments.md)
 
 Done when: the seed-to-seed spread in bits per byte is known.
 
